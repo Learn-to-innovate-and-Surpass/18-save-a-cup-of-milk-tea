@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">省一杯奶茶</string>
+    <color name="cream">#FFF8EA</color>
+    <color name="leaf">#246249</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">@color/leaf</item>
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:colorPrimary">@color/leaf</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/leaf</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <item name="goal_input" type="id" />
+    <item name="save_goal" type="id" />
+    <item name="main_action" type="id" />
+    <item name="edit_goal" type="id" />
+    <item name="undo" type="id" />
+    <item name="history" type="id" />
+    <item name="amount" type="id" />
+    <item name="hint_text" type="id" />
+    <item name="total_saved" type="id" />
+    <item name="daily" type="id" />
+    <item name="week" type="id" />
+    <item name="dialog_goal" type="id" />
+    <item name="dialog_save" type="id" />
+    <item name="scroll" type="id" />
+</resources>

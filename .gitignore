@@ -1,0 +1,32 @@
+# Build output and Android packages belong outside the source tree.
+/out/
+**/build/
+*.apk
+*.aab
+*.idsig
+*.dex
+*.class
+*.jar
+
+# Android signing material and local machine configuration.
+**/signing/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.dpapi
+*.properties
+.env
+.env.*
+local.properties
+
+# IDE and operating system files.
+.gradle/
+.idea/
+.vscode/
+*.iml
+*.log
+Thumbs.db
+.DS_Store
